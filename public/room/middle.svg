@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1950" role="img" aria-label="Middle room view with a mirror, phone and reading desk">
+  <rect width="900" height="1950" fill="#e8e0d1"/>
+  <rect y="1350" width="900" height="600" fill="#b79c77"/>
+  <rect y="1340" width="900" height="18" fill="#8c7354"/>
+
+  <!-- Mirror -->
+  <ellipse cx="175" cy="535" rx="105" ry="160" fill="#9a7b57"/>
+  <ellipse cx="175" cy="535" rx="82" ry="135" fill="#cfe0e6"/>
+  <path d="M120 500c30-35 70-40 105-10" stroke="#ffffff" stroke-width="12" fill="none" opacity="0.7"/>
+  <text x="175" y="745" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#5b4a37" letter-spacing="3">MIRROR</text>
+
+  <!-- Phone -->
+  <rect x="612" y="510" width="104" height="176" rx="16" fill="#3c3a38"/>
+  <rect x="622" y="524" width="84" height="148" rx="10" fill="#cfe0e6"/>
+  <circle cx="664" cy="668" r="6" fill="#777"/>
+  <text x="664" y="735" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#5b4a37" letter-spacing="2">PHONE</text>
+
+  <!-- Desk -->
+  <rect x="180" y="1120" width="520" height="46" rx="8" fill="#87684a"/>
+  <rect x="206" y="1166" width="34" height="240" fill="#6d523a"/>
+  <rect x="640" y="1166" width="34" height="240" fill="#6d523a"/>
+  <rect x="300" y="1060" width="290" height="60" rx="8" fill="#f4ead7"/>
+  <path d="M445 1062v56" stroke="#b5a488" stroke-width="6"/>
+  <path d="M320 1080h110M460 1080h110" stroke="#c3b49a" stroke-width="5"/>
+  <text x="440" y="1280" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#5b4a37" letter-spacing="3">READING DESK</text>
+</svg>

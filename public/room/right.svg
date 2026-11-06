@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1950" role="img" aria-label="Right room view with a calendar and a laptop on a desk">
+  <rect width="900" height="1950" fill="#e8e0d1"/>
+  <rect y="1350" width="900" height="600" fill="#b79c77"/>
+  <rect y="1340" width="900" height="18" fill="#8c7354"/>
+
+  <!-- Calendar -->
+  <rect x="70" y="230" width="290" height="310" rx="10" fill="#f4ead7" stroke="#87684a" stroke-width="8"/>
+  <rect x="70" y="230" width="290" height="62" rx="10" fill="#87684a"/>
+  <g fill="#b9a58a">
+    <rect x="98" y="320" width="44" height="40" rx="4"/>
+    <rect x="154" y="320" width="44" height="40" rx="4"/>
+    <rect x="210" y="320" width="44" height="40" rx="4"/>
+    <rect x="266" y="320" width="44" height="40" rx="4"/>
+    <rect x="98" y="376" width="44" height="40" rx="4"/>
+    <rect x="154" y="376" width="44" height="40" rx="4"/>
+    <rect x="210" y="376" width="44" height="40" rx="4" fill="#c98b6b"/>
+    <rect x="266" y="376" width="44" height="40" rx="4"/>
+    <rect x="98" y="432" width="44" height="40" rx="4"/>
+    <rect x="154" y="432" width="44" height="40" rx="4"/>
+    <rect x="210" y="432" width="44" height="40" rx="4"/>
+    <rect x="266" y="432" width="44" height="40" rx="4"/>
+  </g>
+  <text x="215" y="225" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#5b4a37" letter-spacing="3">CALENDAR</text>
+
+  <!-- Desk and laptop -->
+  <rect x="130" y="1180" width="640" height="46" rx="8" fill="#87684a"/>
+  <rect x="160" y="1226" width="34" height="220" fill="#6d523a"/>
+  <rect x="706" y="1226" width="34" height="220" fill="#6d523a"/>
+  <rect x="380" y="1020" width="380" height="160" rx="10" fill="#4b4a48"/>
+  <rect x="396" y="1036" width="348" height="128" rx="6" fill="#8fa7ad"/>
+  <rect x="340" y="1170" width="460" height="18" rx="6" fill="#6d6c69"/>
+  <text x="560" y="1300" text-anchor="middle" font-family="sans-serif" font-size="32" fill="#5b4a37" letter-spacing="3">LAPTOP</text>
+</svg>
